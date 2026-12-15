@@ -16,7 +16,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:simplified_minecart/tnt"
+        "recipes": "ezrcp:simplified_minecart/tnt"
       }
     }
   },

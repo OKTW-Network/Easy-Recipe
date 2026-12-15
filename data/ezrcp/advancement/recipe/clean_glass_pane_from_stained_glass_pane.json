@@ -14,49 +14,49 @@
     "has_recipe_1": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/1"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/1"
       }
     },
     "has_recipe_2": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/2"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/2"
       }
     },
     "has_recipe_3": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/3"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/3"
       }
     },
     "has_recipe_4": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/4"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/4"
       }
     },
     "has_recipe_5": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/5"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/5"
       }
     },
     "has_recipe_6": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/6"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/6"
       }
     },
     "has_recipe_7": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/7"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/7"
       }
     },
     "has_recipe_8": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:clean_glass_pane_from_stained_glass_pane/8"
+        "recipes": "ezrcp:clean_glass_pane_from_stained_glass_pane/8"
       }
     }
   },

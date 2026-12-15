@@ -14,7 +14,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:bamboo_slab_from_bamboo_block"
+        "recipes": "ezrcp:bamboo_slab_from_bamboo_block"
       }
     }
   },
