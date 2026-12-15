@@ -14,25 +14,25 @@
     "has_recipe_1": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:simplified_chest_boat/mangrove_1"
+        "recipes": "ezrcp:simplified_chest_boat/mangrove_1"
       }
     },
     "has_recipe_2": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:simplified_chest_boat/mangrove_2"
+        "recipes": "ezrcp:simplified_chest_boat/mangrove_2"
       }
     },
     "has_recipe_3": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:simplified_chest_boat/mangrove_3"
+        "recipes": "ezrcp:simplified_chest_boat/mangrove_3"
       }
     },
     "has_recipe_4": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:simplified_chest_boat/mangrove_4"
+        "recipes": "ezrcp:simplified_chest_boat/mangrove_4"
       }
     }
   },

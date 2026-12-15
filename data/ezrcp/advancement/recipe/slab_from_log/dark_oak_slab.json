@@ -14,7 +14,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:slab_from_log/dark_oak_slab"
+        "recipes": "ezrcp:slab_from_log/dark_oak_slab"
       }
     }
   },

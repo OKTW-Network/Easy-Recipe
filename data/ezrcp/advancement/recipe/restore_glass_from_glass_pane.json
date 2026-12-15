@@ -16,7 +16,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:restore_glass_from_glass_pane"
+        "recipes": "ezrcp:restore_glass_from_glass_pane"
       }
     }
   },

@@ -16,7 +16,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:restore_from_slab/cut_red_sandstone"
+        "recipes": "ezrcp:restore_from_slab/cut_red_sandstone"
       }
     }
   },

@@ -14,7 +14,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:ladder_from_planks"
+        "recipes": "ezrcp:ladder_from_planks"
       }
     }
   },

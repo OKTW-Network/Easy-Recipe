@@ -14,7 +14,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "ezrcp:stick_from_log"
+        "recipes": "ezrcp:stick_from_log"
       }
     }
   },
