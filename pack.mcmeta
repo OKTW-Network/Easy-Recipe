@@ -1,9 +1,9 @@
 {
   "pack": {
     "pack_format": 61,
-    "supported_formats": { "max_inclusive": 101.1, "min_inclusive": 61 },
+    "supported_formats": { "max_inclusive": 129, "min_inclusive": 61 },
     "min_format": 61,
-    "max_format": 101.1,
+    "max_format": 129,
     "description": "https://github.com/OKTW-Network/Easy-Recipe"
   }
 }
